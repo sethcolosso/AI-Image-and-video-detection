@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+pillow
+flask
+flask-cors
+werkzeug
+mysql-connector-python
+numpy
+opencv-python
+requests
